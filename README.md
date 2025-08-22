@@ -4,7 +4,8 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&color=1F7A8C&width=500&lines=%22Code+is+like+humor.+When+you+have+to+explain+it,+it's+bad.%22+%E2%80%93+Cory+House" alt="Developer Quote Typing Animation" />
+  <!-- Using 2-line typing SVG for full quote display -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&color=1F7A8C&width=500&lines=Code+is+like+humor...;When+you+have+to+explain+it,+it's+bad." alt="Developer Quote Typing Animation" />
 </p>
 
 ---
@@ -44,15 +45,19 @@
 
 ---
 
-<!-- ================= GitHub Stats & Streaks ================= -->
+<!-- ================= GitHub Stats & Animated Streak ================= -->
 ## 📊 GitHub Stats & Streaks
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rostan0511&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Rostan0511&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
-  <br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rostan0511&theme=github_dark" alt="Profile Details" />
+  <!-- Animated gradient streak effect under streak stats -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rostan0511&theme=dark&hide_border=false" alt="GitHub Streak" style="border-radius: 12px;" />
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api?username=Rostan0511&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" style="border-radius: 12px;" />
+  <br><br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rostan0511&theme=github_dark" alt="Profile Details" style="border-radius: 12px;" />
+  <br><br>
+  <!-- Custom animated GIF for streak-like effect -->
+  <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" alt="Animated Streak" width="300"/>
 </div>
 
 ---
